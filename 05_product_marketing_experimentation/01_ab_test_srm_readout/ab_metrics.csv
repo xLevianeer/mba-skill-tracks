@@ -1,0 +1,2 @@
+raw_rows,mismatched_removed,duplicate_users_removed,clean_users,control_n,treatment_n,control_cvr_pct,treatment_cvr_pct,abs_lift_pp,rel_lift_pct,ci_95_low_pp,ci_95_high_pp,z_stat,p_value_two_sided,srm_chi2,srm_p_value,srm_passed,mde_80pct_power_pp,verdict
+294478,3893,1,290584,145274,145310,12.0386,11.8808,-0.1578,-1.31,-0.3938,0.0781,-1.311,0.1899,0.0045,0.9468,True,0.338,DO NOT SHIP — No statistically significant lift (95% CI spans 0; upper bound too small to justify rollout cost).

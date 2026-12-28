@@ -1,0 +1,7 @@
+step,users,pct_of_signup,step_conv_pct
+Signup,10000,100.0,100.0
+Verify Email,8200,82.0,82.0
+Create Project,5900,59.0,72.0
+Invite Teammate,2950,29.5,50.0
+Connect Data,2100,21.0,71.2
+Paid Convert,680,6.8,32.4
